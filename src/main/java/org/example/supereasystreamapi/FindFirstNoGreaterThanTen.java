@@ -9,6 +9,8 @@ public class FindFirstNoGreaterThanTen {
 
         List<Integer> list =  List.of(33,23,65,34,13,11,7);
 
+       // List<Integer> a = list.stream().filter(n->n>10).toList();
+
         Optional<Integer> result = list.stream().filter(n-> n>10).findFirst();
 
         System.out.println(result.orElse(null));
